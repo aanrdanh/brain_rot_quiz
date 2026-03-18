@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Brainrot Quiz</string>
+    <string name="welcome_title_pick_fav">Welcome to the Brainrot Quiz Adventure!</string>
+    <string name="guidance_pick_fav">Pick your 3 favorite characters to get started!</string>
+    <string name="start">Start</string>
+    <string name="sound_quiz">Sound Quiz</string>
+    <string name="image_quiz">Image Quiz</string>
+    <string name="emoji_quiz">Emoji Quiz</string>
+    <string name="who_is">Who Is</string>
+    <string name="name_quiz">Name Quiz</string>
+    <string name="wiki">Wiki</string>
+</resources>

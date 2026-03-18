@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ballerina_cappuccina",
+    "name": "Ballerina Cappuccina",
+    "popular": true,
+    "emoji": "☕ + 💃 + 🩰"
+  },
+  {
+    "id": "ballerino_lololo",
+    "name": "Ballerino Lololo",
+    "popular": false,
+    "emoji": "🥤 + 💪 + 🩰"
+  },
+  {
+    "id": "bananita_dolfinita",
+    "name": "Bananita Dolfinita",
+    "popular": false,
+    "emoji": "🐬 + 🍌"
+  },
+  {
+    "id": "blueberrinni_octopussini",
+    "name": "Blueberrinni Octopussini",
+    "popular": true,
+    "emoji": "🐙 + 🫐"
+  },
+  {
+    "id": "bobrini_cocococini",
+    "name": "Bobrini Cocococini",
+    "popular": false,
+    "emoji": "🦫 + 🥥"
+  },
+  {
+    "id": "bobrito_bandito",
+    "name": "Bobrito Bandito",
+    "popular": true,
+    "emoji": "🦫 + 🕵️ + 🔫"
+  },
+  {
+    "id": "bombardiere_lucertola",
+    "name": "Bombardiere Lucertola",
+    "popular": false,
+    "emoji": "🦎 + ✈️ + 💣"
+  },
+  {
+    "id": "bombardiro_crocodilo",
+    "name": "Bombardiro Crocodilo",
+    "popular": true,
+    "emoji": "🐊 + ✈️ + 💣"
+  },
+  {
+    "id": "bomboclat_crococlat",
+    "name": "Bomboclat Crococlat",
+    "popular": false,
+    "emoji": "🐊 + 🚀 + ☢️"
+  },
+  {
+    "id": "bombombini_gusini",
+    "name": "Bombombini Gusini",
+    "popular": true,
+    "emoji": "🦆 + ✈️ + 💣"
+  },
+  {
+    "id": "boneca_ambalabu",
+    "name": "Boneca Ambalabu",
+    "popular": true,
+    "emoji": "🐸 + 🛞"
+  },
+  {
+    "id": "brri_brri_bicus_dicus_bombicus",
+    "name": "Brri Brri Bicus Dicus Bombicus",
+    "popular": false,
+    "emoji": "🐧 + 💂 + 🍓"
+  },
+  {
+    "id": "brr_brr_patapim",
+    "name": "Brr Brr Patapim",
+    "popular": true,
+    "emoji": "👃 + 🌳 + 🦶"
+  },
+  {
+    "id": "bulbito_bandito_traktorito",
+    "name": "Bulbito Bandito Traktorito",
+    "popular": false,
+    "emoji": "🥔 + 🚜 + 🕶️ + 🔫"
+  },
+  {
+    "id": "bumbulfabi_bafibum",
+    "name": "Bumbulfabi Bafibum",
+    "popular": false,
+    "emoji": "🐷 + 🗄️ + 🦶"
+  },
+  {
+    "id": "burbaloni_lulilolli",
+    "name": "Burbaloni Lulilolli",
+    "popular": false,
+    "emoji": "🦫 + 🥥"
+  },
+  {
+    "id": "cabrospaghetti_mistico",
+    "name": "Cabrospaghetti Mistico",
+    "popular": false,
+    "emoji": "🐐 + 🍝"
+  },
+  {
+    "id": "cappuccino_assassino",
+    "name": "Cappuccino Assassino",
+    "popular": true,
+    "emoji": "☕ + 🥷"
+  },
+  {
+    "id": "centralucci_nuclearucci",
+    "name": "Centralucci Nuclearucci",
+    "popular": false,
+    "emoji": "☢️ + 🦶 + 🩴"
+  },
+  {
+    "id": "chai_mastro",
+    "name": "Chai Mastro",
+    "popular": false,
+    "emoji": "🧘 + ☕"
+  },
+  {
+    "id": "chimpansini_capuchini",
+    "name": "Chimpansini Capuchini",
+    "popular": false,
+    "emoji": "🐒 + 🧑 + 🍳 + ☕"
+  },
+  {
+    "id": "chimpanzini_bananini",
+    "name": "Chimpanzini Bananini",
+    "popular": true,
+    "emoji": "🦍 + 🍌"
+  },
+  {
+    "id": "cicciobardo_ciccionazzo",
+    "name": "Cicciobardo Ciccionazzo",
+    "popular": false,
+    "emoji":  "\uD83E\uDDD1 + ✈️"
+  },
+  {
+    "id": "coccodrillo_formaggioso",
+    "name": "Coccodrillo Formaggioso",
+    "popular": false,
+    "emoji": "🐊 + 🧀"
+  },
+  {
+    "id": "cocofanto_elefanto",
+    "name": "Cocofanto Elefanto",
+    "popular": false,
+    "emoji": "🐘 + 🥥"
+  },
+  {
+    "id": "cookienni_racoonini",
+    "name": "Cookienni Racoonini",
+    "popular": false,
+    "emoji": "🦝 + 🍪"
+  },
+  {
+    "id": "crocodilo_potatino",
+    "name": "Crocodilo Potatino",
+    "popular": false,
+    "emoji": "🐊 + 🥔"
+  },
+  {
+    "id": "dexter_mornanabanana",
+    "name": "Dexter Mornanabanana",
+    "popular": false,
+    "emoji": "🤾 + 🏐 + 🍌"
+  },
+  {
+    "id": "elephantuchi_bananuchi",
+    "name": "Elephantuchi Bananuchi",
+    "popular": false,
+    "emoji": "🐘 + 🍌"
+  },
+  {
+    "id": "el_maialino_candito",
+    "name": "El Maialino Candito",
+    "popular": false,
+    "emoji": "🐖 + 🍬 + \uD83C\uDF3D"
+  },
+  {
+    "id": "espressona_sinogra",
+    "name": "Espressona Sinogra",
+    "popular": true,
+    "emoji": "☕ + 🚬"
+  },
+  {
+    "id": "frigo_camelo",
+    "name": "Frigo Camelo",
+    "popular": true,
+    "emoji": "🐪 + ❄️"
+  },
+  {
+    "id": "fruli_frula",
+    "name": "Fruli Frula",
+    "popular": true,
+    "emoji": "🐧 + 🕶️ + ☕"
+  },
+  {
+    "id": "gangster_footera",
+    "name": "Gangster Footera",
+    "popular": false,
+    "emoji": "🦶 + 🕶️ + 🔫"
+  },
+  {
+    "id": "garamaraman_dan_madudungdung_tak_tuntung_perkuntung",
+    "name": "Garamaraman dan Madudungdung tak tuntung perkuntung",
+    "popular": true,
+    "emoji": "🧂 + 🦵  🍯 + 🦵"
+  },
+  {
+    "id": "gattino_aeroplanino",
+    "name": "Gattino Aeroplanino",
+    "popular": false,
+    "emoji": "🐱 + ✈️"
+  },
+  {
+    "id": "girafa_celestre",
+    "name": "Girafa Celestre",
+    "popular": true,
+    "emoji": "🦒 + 🍉 + 🧑 + 🚀"
+  },
+  {
+    "id": "glorbo_fruttodrillo",
+    "name": "Glorbo Fruttodrillo",
+    "popular": true,
+    "emoji": "🐊 + 🍉"
+  },
+  {
+    "id": "gorillo_watermellondrillo",
+    "name": "Gorillo Watermellondrillo",
+    "popular": false,
+    "emoji": "🦍 + 🍉"
+  },
+  {
+    "id": "graipussi_medussi",
+    "name": "Graipussi Medussi",
+    "popular": false,
+    "emoji": "🦑 + 🍇"
+  },
+  {
+    "id": "granchio_tostapane",
+    "name": "Granchio Tostapane",
+    "popular": false,
+    "emoji": "🦞 + 🍞"
+  },
+  {
+    "id": "hipopotamino_supermarketino",
+    "name": "Hipopotamino Supermarketino",
+    "popular": false,
+    "emoji": "🦛 + 🛒"
+  },
+  {
+    "id": "il_cacto_hipopotamo",
+    "name": "Il Cacto Hipopotamo",
+    "popular": true,
+    "emoji": "🦛 + 🌵 + 🩴"
+  },
+  {
+    "id": "kiwitto_banditto",
+    "name": "Kiwitto Banditto",
+    "popular": false,
+    "emoji": "🥝 + 🤠 + 💰 + 🔫"
+  },
+  {
+    "id": "la_vaca_saturno_saturnita",
+    "name": "La Vaca Saturno Saturnita",
+    "popular": true,
+    "emoji": "🐄 + 🪐 + 🦶"
+  },
+  {
+    "id": "la_zebritta_granittita",
+    "name": "La Zebritta Granittita",
+    "popular": false,
+    "emoji": "🪅 + ☂️"
+  },
+  {
+    "id": "leoparducci_grapefruitucci",
+    "name": "Leoparducci Grapefruitucci",
+    "popular": false,
+    "emoji": "🐆 + 🍋"
+  },
+  {
+    "id": "lirili_larila",
+    "name": "Lirili Larila",
+    "popular": true,
+    "emoji": "🐘 + 🌵 + 🩴"
+  },
+  {
+    "id": "los_jalapenos_estan_durmiendo",
+    "name": "Los Jalapenos Estan Durmiendo",
+    "popular": false,
+    "emoji": "🌶️ + 🛌 + 💤"
+  },
+  {
+    "id": "los_liriliritos_dicen_larila",
+    "name": "Los Liriliritos Dicen Larila",
+    "popular": false,
+    "emoji": "🐘 + 🌵 + 🩴"
+  },
+  {
+    "id": "los_timates_dicen_que_no",
+    "name": "Los Timates Dicen Que No",
+    "popular": false,
+    "emoji": "🍅 + 😡 + 🙅"
+  },
+  {
+    "id": "los_tralaleritos_dicen_tralala",
+    "name": "Los Tralaleritos Dicen Tralala",
+    "popular": false,
+    "emoji": "🦈 + 👟 + \uD83D\uDC76"
+  },
+  {
+    "id": "matteo",
+    "name": "Matteo",
+    "popular": false,
+    "emoji": "🤥 + 🕶️ + 🎩"
+  },
+  {
+    "id": "mousarini_pistolini",
+    "name": "Mousarini Pistolini",
+    "popular": false,
+    "emoji": "🐁 + 🍌 + 🔫"
+  },
+  {
+    "id": "mucca_banaucca",
+    "name": "Mucca Banaucca",
+    "popular": false,
+    "emoji": "🐂 + 🍌"
+  },
+  {
+    "id": "nikotiiiiiiiiin",
+    "name": "Nikotiiiiiiiiin",
+    "popular": false,
+    "emoji": "☠️ + 🚬"
+  },
+  {
+    "id": "noooo_broooo",
+    "name": "Noooo Broooo",
+    "popular": false,
+    "emoji": "☠️ + 😲 + 🙏"
+  },
+  {
+    "id": "nooo_i_need_coffee",
+    "name": "Nooo I Need Coffee",
+    "popular": false,
+    "emoji": "☠️ + ☕"
+  },
+  {
+    "id": "nooo_where_is_my_proteiniii",
+    "name": "Nooo Where Is My Proteiniii",
+    "popular": false,
+    "emoji": "☠️ + 💪"
+  },
+  {
+    "id": "orangutini_ananasini",
+    "name": "Orangutini Ananasini",
+    "popular": true,
+    "emoji": "🦍 + 🍍"
+  },
+  {
+    "id": "penguineli_cactusini",
+    "name": "Penguineli Cactusini",
+    "popular": false,
+    "emoji": "🐧 + 🌵 + 🤠"
+  },
+  {
+    "id": "perochello_lemonchello",
+    "name": "Perochello Lemonchello",
+    "popular": false,
+    "emoji": "🐦 + 🍋"
+  },
+  {
+    "id": "piccione_macchina",
+    "name": "Piccione Macchina",
+    "popular": false,
+    "emoji": "🕊️ + 🚐 + 👟"
+  },
+  {
+    "id": "pipi_strawberry",
+    "name": "Pipi Strawberry",
+    "popular": false,
+    "emoji": "🐿️ + 🍓"
+  },
+  {
+    "id": "pot_hotspot",
+    "name": "Pot hotspot",
+    "popular": false,
+    "emoji": "☠️ + 📱 + 🌐"
+  },
+  {
+    "id": "raccooni_watermelunni",
+    "name": "Raccooni Watermelunni",
+    "popular": false,
+    "emoji": "🦝 + 🍉"
+  },
+  {
+    "id": "spijoniro_golubiro",
+    "name": "Spijoniro Golubiro",
+    "popular": true,
+    "emoji": "🕊️ + 🕵️ + 📷"
+  },
+  {
+    "id": "svinino_bombondino",
+    "name": "Svinino Bombondino",
+    "popular": true,
+    "emoji": "🐷 + 💣"
+  },
+  {
+    "id": "ta_ta_ta_ta_ta_ta_ta_ta_ta_ta_ta_sahur",
+    "name": "Ta Ta Ta Ta Ta Ta Ta Ta Ta Ta Ta Sahur",
+    "popular": false,
+    "emoji": "🫖 + 🙂 + 🦵"
+  },
+  {
+    "id": "tigroligre_frutonni",
+    "name": "Tigroligre Frutonni",
+    "popular": false,
+    "emoji": "🐅 + 🍋"
+  },
+  {
+    "id": "tigrrullini_watermellini",
+    "name": "Tigrrullini Watermellini",
+    "popular": true,
+    "emoji": "🐯 + 🍉"
+  },
+  {
+    "id": "tiramisubmarini",
+    "name": "Tiramisubmarini",
+    "popular": false,
+    "emoji": "\uD83C\uDF70 + \uD83D\uDEA2"
+  },
+  {
+    "id": "tirilicalica_tirilicalaco",
+    "name": "Tirilicalica Tirilicalaco",
+    "popular": false,
+    "emoji": "🐓 + 🌬️ + ❄️"
+  },
+  {
+    "id": "tracotucotulu_delapeladustuz",
+    "name": "Tracotucotulu Delapeladustuz",
+    "popular": false,
+    "emoji": "🐪 + 🚗 + 🦵"
+  },
+  {
+    "id": "tralachicko_jockerito",
+    "name": "Tralachicko Jockerito",
+    "popular": false,
+    "emoji": "🦈 + 🦆 + 👟"
+  },
+  {
+    "id": "tralalero_tralala",
+    "name": "Tralalero Tralala",
+    "popular": true,
+    "emoji": "🦈 + 👟"
+  },
+  {
+    "id": "tralalita_tralalelita",
+    "name": "Tralalita Tralalelita",
+    "popular": false,
+    "emoji": "👧 + 🦈 + 👟"
+  },
+  {
+    "id": "trenostruzzo_turbo_3000",
+    "name": "Trenostruzzo Turbo 3000",
+    "popular": false,
+    "emoji": "🐓 + 🚂 + 🚽"
+  },
+  {
+    "id": "trexo_durexo",
+    "name": "Trexo Durexo",
+    "popular": false,
+    "emoji": "🦖 + 🔞"
+  },
+  {
+    "id": "tric_trac_baraboom",
+    "name": "Tric Trac baraboom",
+    "popular": false,
+    "emoji": "🐿️ + 🥒 + 🦶"
+  },
+  {
+    "id": "tripa_tropa_tralala_lirilira_tung_tung_sahur_boneka_tung_tung_tralalelo_tripi_tropa_crocodina",
+    "name": "TRIPA TROPA TRALALA LIRILIRA TUNG TUNG SAHUR BONEKA TUNG TUNG TRALALELO TRIPI TROPA CROCODINA",
+    "popular": false,
+    "emoji": "🦐 + 🦈 + 👟 + 🐘 + 🌵 + 🩴 + 🪵 + 🥁 + 🐸 + 🛞"
+  },
+  {
+    "id": "trippi_troppi",
+    "name": "Trippi Troppi",
+    "popular": true,
+    "emoji": "🐈 + 🦐"
+  },
+  {
+    "id": "trulimero_trulichina",
+    "name": "Trulimero Trulichina",
+    "popular": true,
+    "emoji": "🐱 + 🐟 + 🦵"
+  },
+  {
+    "id": "tunga_tunga_tunga_tunga_sahur",
+    "name": "Tunga Tunga Tunga Tunga Sahur",
+    "popular": false,
+    "emoji": "👧 + 🪵 + 🥁"
+  },
+  {
+    "id": "tung_tung_tung_tung_tung_tung_tung_tung_tung_sahur",
+    "name": "Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur",
+    "popular": true,
+    "emoji": "🪵 + 🙂 + 🥁"
+  },
+  {
+    "id": "unta_tob_tobi_tob",
+    "name": "Unta Tob Tobi Tob",
+    "popular": false,
+    "emoji": "🐪 + 🤠 + 🌵"
+  },
+  {
+    "id": "un_tigre_mango",
+    "name": "Un Tigre Mango",
+    "popular": false,
+    "emoji": "🐅 + 🥭"
+  },
+  {
+    "id": "u_din_din_din_din_dun_ma_din_din_din_dun",
+    "name": "U Din Din Din Din Dun Ma Din Din Din Dun",
+    "popular": true,
+    "emoji": "🍊 + 💪"
+  },
+  {
+    "id": "valorantucci_streamerucci_monkeyucci",
+    "name": "Valorantucci Streamerucci Monkeyucci",
+    "popular": false,
+    "emoji": "🐒 + 🖥️ + 🎮 + 🔫"
+  },
+  {
+    "id": "zibra_zubra_zibralini",
+    "name": "Zibra Zubra Zibralini",
+    "popular": false,
+    "emoji": "🦓 + 🍉 + 🦵"
+  }
+]
