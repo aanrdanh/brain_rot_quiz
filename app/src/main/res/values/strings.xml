@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Brainrot Quiz</string>
+    <string name="app_name">Brainrot Quizz</string>
     <string name="welcome_title_pick_fav">Welcome to the Brainrot Quiz Adventure!</string>
     <string name="guidance_pick_fav">Pick your 3 favorite characters to get started!</string>
     <string name="start">Start</string>
@@ -9,4 +9,20 @@
     <string name="who_is">Who Is</string>
     <string name="name_quiz">Name Quiz</string>
     <string name="wiki">Wiki</string>
+    <string name="preview">Preview</string>
+    <string name="select_difficult">Select Difficulty</string>
+    <string name="your_name">Your Name</string>
+    <string name="enter_your_name">Enter your name...</string>
+    <string name="player1">Player 1</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+    <string name="question_mark">(?)</string>
+    <string name="question_mark_alone">\?</string>
+    <string name="easy_icon">😇</string>
+    <string name="medium_icon">😬</string>
+    <string name="hard_icon">😈</string>
+    <string name="udindin">U Din Din?</string>
+    <string name="quiz">Quiz</string>
+    <string name="questions_done">/20</string>
 </resources>

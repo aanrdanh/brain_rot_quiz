@@ -1,5 +1,11 @@
 package com.example.brainrotquiz;
 
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.util.Log;
+
+import java.io.InputStream;
+
 public class BrainRotCharacter {
     private String id;
     private String name;
@@ -30,4 +36,22 @@ public class BrainRotCharacter {
     public boolean isPopular() {
         return popular;
     }
+    public String rotPicFromChar() {
+        return (this.name+".webp");
+    }
+    public Drawable rotDrawableFromChar(Context context) {
+        InputStream ims;
+        Drawable drawable;
+        try
+        {
+            ims = context.getAssets().open(this.rotPicFromChar());
+            drawable = Drawable.createFromStream(ims, null);
+            ims.close();
+            return drawable;
+        } catch (Exception e) {
+            Log.i("BrainRotCharacter", "rotDrawableFromChar: failed");
+            return null;
+        }
+    }
+
 }
